@@ -1,0 +1,45 @@
+# === BẢO MẬT: TUYỆT ĐỐI KHÔNG ĐƯA MẬT KHẨU & CẤU HÌNH LÊN GIT ===
+wp-config.php
+wp-config-local.php
+wp-config-sample.php
+.env
+.env.*
+*.key
+*.pem
+*.p12
+.htaccess
+.htpasswd
+
+# === CƠ SỞ DỮ LIỆU & BẢN SAO LƯU ===
+*.sql
+*.sql.gz
+*.bak
+*.backup
+*.zip
+*.tar.gz
+wp-content/backups*/
+wp-content/updraft/
+wp-content/ai1wm-backups/
+wp-content/backup-db/
+
+# === LÕI WORDPRESS & THƯ MỤC TẠM / CACHE / UPLOAD ===
+wp-admin/
+wp-includes/
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/wflogs/
+wp-content/debug.log
+error_log
+*.log
+
+# === HỆ ĐIỀU HÀNH & TRÌNH SOẠN THẢO ===
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+node_modules/
+vendor/
